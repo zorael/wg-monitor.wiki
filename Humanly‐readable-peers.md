@@ -1,4 +1,4 @@
-Wireguard peer public keys are random 44-character Base64-encoded strings, and are not well-suited to serve as humanly-readable representations. `sX9vUJ6y0BDf6hO8nbxlsKXVt+W9lra5KBaS7aUtgba=` is great as a machine-readable key, but not so much as a peer name in notifications.
+Wireguard peer public keys are random 44-character [Base64](https://en.wikipedia.org/wiki/Base64)-encoded strings, and are generally not well-suited to serve as humanly-readable representations. `sX9vUJ6y0BDf6hO8nbxlsKXVt+W9lra5KBaS7aUtgba=` is great as a machine-readable key, but not so much as a peer name in notifications.
 
 One way to get around this is to generate a so-called *vanity key*. This is a Wireguard key whose public key starts with some memorable few characters, like `joe///A7bVbTv2OVM3jzx2PeHw7EldrkyB8tkz31Oi0=`. Generating these requires brute force and can take days and weeks, depending on how many characters you require. Seven characters may take literal months.
 
