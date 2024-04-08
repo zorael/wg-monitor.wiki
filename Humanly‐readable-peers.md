@@ -4,7 +4,7 @@ One way to get around this is to generate a so-called *vanity key*. This is a Wi
 
 You can find a generator [here](https://github.com/axllent/wireguard-vanity-keygen), [here](https://github.com/warner/wireguard-vanity-address) is another. 
 
-Regardless of whether or not a vanity key is used, peers will be referred to in notifications by the first six characters of their public key, with the first character in capital form if applicable, and the following in lowercase. In addition, if a `/` is encountered in the name, it will be cropped to the character up to (and excluding) the slash. Furthermore, if a `+` is encountered followed by an integer `1-3`, it will be read as that order *electrical phase* of the peer, in line with the intended use-case of the program. If it is followed by anything else, it will be cropped as if the `+` were a `/`.
+Regardless of whether or not a vanity key is used, peers will be referred to in notifications by the first **seven** characters of their public key, with the first character in capital form if applicable, and the following in lowercase. In addition, if a `/` is encountered in the name, it will be cropped to the character up to (and excluding) the slash. Furthermore, if a `+` is encountered followed by an integer `1-3`, it will be read as that order *electrical phase* of the peer, in line with the intended use-case of the program. If it is followed by anything else, it will be cropped as if the `+` were a `/`.
 
 ### Examples
 
